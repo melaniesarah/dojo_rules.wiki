@@ -1,6 +1,6 @@
 Welcome to the dojo_rules wiki! In this wiki we'll provide you with information you can use to create your own dojo!
 
-All members should read the rules
+All members should read the rules. (WHAT?!?! I thought I was supposed to add this stuff"
 
 [link](https://github.com/deadlyvipers)
 
